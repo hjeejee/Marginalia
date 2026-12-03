@@ -1,0 +1,11 @@
+{
+  "naver_blog_id": "howtofindreallove",
+  "category_keywords": ["study", "stdy"],
+  "site_title": "Korean Cultural Policy Notes",
+  "site_tagline": "English summaries of my Korean-language research notes on Korean cultural policy",
+  "site_url": "https://YOUR-GITHUB-ID.github.io/kculture-archive",
+  "author_name": "YOUR NAME",
+  "model": "claude-sonnet-5-5",
+  "skip_off_topic": true,
+  "max_new_posts_per_run": 5
+}
